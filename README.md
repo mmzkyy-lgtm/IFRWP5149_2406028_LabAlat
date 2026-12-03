@@ -34,3 +34,9 @@
     Kakas  : Draw.io
     Kelas  : A
     Status : Latihan pertemuan 6 ACTIVITY DIAGRAM: DARI SKENARIO KE ALUR AKTIVITAS
+
+    Nama   : Maulana Muhammad Zaki
+    Nim    : 2406028
+    Kakas  : Draw.io
+    Kelas  : A
+    Status : Latihan pertemuan 7/8 SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS
