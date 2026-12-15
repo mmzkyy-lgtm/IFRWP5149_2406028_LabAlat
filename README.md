@@ -47,3 +47,12 @@
     Kakas  : Draw.io
     Kelas  : A
     Status : Latihan pertemuan 8 CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE MODEL DESAIN
+
+
+    Nama   : Maulana Muhammad Zaki
+    Nim    : 2406028
+    Kakas  : Draw.io
+    Kelas  : A
+    Status : Latihan pertemuan 9   COMPONENT DIAGRAM: DARI CLASS DAN PACKAGE KE KOMPONEN PERANGKAT LUNAK
+
+  
